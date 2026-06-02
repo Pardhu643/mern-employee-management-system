@@ -1,0 +1,1 @@
+import express from 'express';import {getAll,create,update,remove} from '../controllers/employeeController.js';const r=express.Router();r.get('/',getAll);r.post('/',create);r.put('/:id',update);r.delete('/:id',remove);export default r;

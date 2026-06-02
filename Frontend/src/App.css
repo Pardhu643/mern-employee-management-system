@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f1f5f9;
+}
+
+.app-layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #4f46e5,
+    #7c3aed
+  );
+  color: white;
+  position: fixed;
+  padding: 25px;
+}
+
+.sidebar h3 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 18px 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.main-content {
+  margin-left: 260px;
+  width: calc(100% - 260px);
+  padding: 25px;
+}
+
+.dashboard-card {
+  color: white;
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  transition: .3s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+}
+
+.card-1 {
+  background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.card-2 {
+  background: linear-gradient(135deg,#11998e,#38ef7d);
+}
+
+.card-3 {
+  background: linear-gradient(135deg,#f7971e,#ffd200);
+}
+
+.card-4 {
+  background: linear-gradient(135deg,#ff416c,#ff4b2b);
+}
+
+.card {
+  border-radius: 20px !important;
+}
+
+.table {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.btn-primary {
+  background: #6366f1;
+  border: none;
+}

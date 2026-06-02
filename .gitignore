@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# frontend/backend node modules (extra safety)
+Frontend/node_modules/
+Backend/node_modules/
+
+# env
+.env
+
+# build outputs
+dist/
+build/
+.vite/
+
+# logs
+npm-debug.log*
