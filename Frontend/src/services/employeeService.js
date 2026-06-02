@@ -1,7 +1,8 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/employees",
+  baseURL:
+    "https://employee-management-api-xygd.onrender.com/api/employees",
 });
 
 export const getEmployees = () => API.get("/");
